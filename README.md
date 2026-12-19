@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Workers](https://cloudflare.com)**  
-
-  Global serverless edge compute platform running JavaScript, TypeScript, Python, and WebAssembly inside V8 isolates across 300+ cities with zero cold starts, Durable Objects, and D1/KV/R2 bindings.
-
-
-
-- **[AWS Lambda & Lambda@Edge](https://amazon.com)**  
-
-  Industry-standard event-driven serverless compute service executing code across AWS regions and CloudFront edge locations with automatic concurrency scaling and pay-per-millisecond billing.
-
-
-
-- **[Deno Deploy](https://deno.com)**  
-
-  Globally distributed serverless JavaScript and TypeScript isolate runtime built on Deno offering sub-millisecond cold starts, built-in Deno KV, queues, and native Web Standard APIs.
-
-
-
-- **[Fastly Compute](https://fastly.com)**  
-
-  WebAssembly-powered serverless edge computing environment executing compiled Rust, Go, JavaScript, and C++ applications across Fastly's high-speed global edge network.
-
-
-
-- **[Vercel Edge Functions & Fluid Compute](https://vercel.com)**  
-
-  Serverless and edge compute layer enabling dynamic request routing, streaming SSR, geolocation personalization, and low-latency API execution close to end users.
-
-
-
-- **[Netlify Edge Functions](https://netlify.com)**  
-
-  Deno-powered serverless runtime integrated into Netlify's global edge network for modifying HTTP requests/responses, A/B testing, and localized content delivery.
-
-
-
-- **[Fly.io (Fly Machines)](https://fly.io)**  
-
-  Distributed application platform launching fast-booting Firecracker microVMs on demand across 30+ global regions with automatic scale-to-zero and Anycast routing.
-
-
-
-- **[Modal](https://modal.com)**  
-
-  Serverless Python cloud runtime allowing developers to run high-concurrency CPU/GPU functions, scheduled jobs, and AI inference endpoints in milliseconds via simple code decorators.
-
-
-
-- **[Val Town](https://val.town)**  
-
-  Social, browser-native serverless JavaScript/TypeScript platform for writing, hosting, scheduling, and chaining lightweight HTTP endpoints, cron jobs, and email handlers instantly.
-
-
-
-- **[Google Cloud Run](https://google.com)**  
-
-  Fully managed serverless container platform running stateless HTTP and event-driven services with rapid scale-to-zero, GPU support, and multi-region deployment.
+| Platform | Description | Starting Price | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Cloud Run](https://google.com)** | Fully managed serverless container platform running stateless HTTP and event-driven services with rapid scale-to-zero, GPU support, and multi-region deployment. | Pay-as-you-go: $0.00002400/vCPU-sec, $0.00000250/GiB-sec, $0.40/million requests | **Always Free:** 2M requests/mo, 180,000 vCPU-sec/mo, 360,000 GiB-sec/mo, 1 GB North America egress/mo (plus $300/90-day new customer trial) | ~$2T+ market cap / ~$350B+ annual revenue (Alphabet) |
+| **[AWS Lambda & Lambda@Edge](https://amazon.com)** | Industry-standard event-driven serverless compute service executing code across AWS regions and CloudFront edge locations with automatic concurrency scaling and pay-per-millisecond billing. | Pay-as-you-go: $0.20/million requests + $0.0000166667/GB-sec (x86) | **Always Free:** 1M requests/mo, 400,000 GB-sec compute/mo, 100 GB HTTP response streaming/mo, 512 MB `/tmp` storage | ~$2T+ market cap / ~$638B+ annual revenue (Amazon) |
+| **[Cloudflare Workers](https://cloudflare.com)** | Global serverless edge compute platform running JavaScript, TypeScript, Python, and WebAssembly inside V8 isolates across 300+ cities with zero cold starts, Durable Objects, and D1/KV/R2 bindings. | **Workers Paid:** $5/mo (includes 10M requests & 30M CPU ms/mo) | **Free Forever:** 100,000 requests/day, 10 ms CPU time/request, 128 MB memory/request, 50 subrequests/request | ~$40B+ market cap / ~$1.6B+ annual revenue (Cloudflare) |
+| **[Modal](https://modal.com)** | Serverless Python cloud runtime allowing developers to run high-concurrency CPU/GPU functions, scheduled jobs, and AI inference endpoints in milliseconds via simple code decorators. | Pay-per-second: $0.0000131/CPU core-sec, $0.00000222/GiB-sec | **Starter (Free):** $30/mo free compute credits, 3 workspace seats, up to 10 concurrent GPUs, 1 TiB/mo egress, 5 crons | $15.75B valuation / $1B+ ARR (Modal Labs) |
+| **[Vercel Edge Functions & Fluid Compute](https://vercel.com)** | Serverless and edge compute layer enabling dynamic request routing, streaming SSR, geolocation personalization, and low-latency API execution close to end users. | **Pro:** $20/user/mo (includes $20/mo usage credit; $0.60/M invocations after) | **Hobby (Free, non-commercial):** 1M invocations/mo, 4 active CPU-hours/mo, 360 GB-hours memory/mo, 300s max duration | $9.3B valuation / ~$340M–$700M ARR (Vercel) |
+| **[Netlify Edge Functions](https://netlify.com)** | Deno-powered serverless runtime integrated into Netlify's global edge network for modifying HTTP requests/responses, A/B testing, and localized content delivery. | **Pro:** $19/member/mo (credit-based usage; 10 credits/GB-hour compute) | **Free Forever:** 300 credits/mo (hard cap), 50 ms CPU time/request, 512 MB memory, 20 MB bundle size | ~$2B valuation / ~$130M ARR (Netlify) |
+| **[Fastly Compute](https://fastly.com)** | WebAssembly-powered serverless edge computing environment executing compiled Rust, Go, JavaScript, and C++ applications across Fastly's high-speed global edge network. | Pay-as-you-go: $0.50/million requests + $0.000033/GB-sec (after free tier) | **Free Developer Tier:** 10M Compute requests/mo, 100 GB CDN bandwidth/mo, 50 ms CPU time/request, 128 MB heap | ~$1B+ market cap / ~$540M+ annual revenue (Fastly) |
+| **[Fly.io (Fly Machines)](https://fly.io)** | Distributed application platform launching fast-booting Firecracker microVMs on demand across 30+ global regions with automatic scale-to-zero and Anycast routing. | Pay-as-you-go: ~$2.19/mo for 1 shared-CPU-1x (256 MB RAM) running 24/7 | **Free Plan:** $5/mo recurring credit (with card) or $1/7-day trial (no card, 5-min auto-stop); max 3 shared-CPU Machines, 5 GB/volume | ~$467M valuation / ~$11.2M+ est. revenue (Fly.io) |
+| **[Deno Deploy](https://deno.com)** | Globally distributed serverless JavaScript and TypeScript isolate runtime built on Deno offering sub-millisecond cold starts, built-in Deno KV, queues, and native Web Standard APIs. | **Pro:** $20/mo (includes higher request, CPU, and bandwidth quotas) | **Free Forever:** 1M inbound requests/mo, 20 GiB egress/mo, 10 CPU hours/mo, 150 GiB-hours memory/mo, 5 custom domains | ~$100M–$125M est. valuation / $26M raised (Deno Land) |
+| **[Val Town](https://val.town)** | Social, browser-native serverless JavaScript/TypeScript platform for writing, hosting, scheduling, and chaining lightweight HTTP endpoints, cron jobs, and email handlers instantly. | **Pro:** $10/mo (Business: $100/mo) | **Free Forever:** 100,000 runs/day, 1-min execution timeout, 15-min min cron interval, 2,500 public/unlisted vals, 3-day logs *(Note: winding down Jan 2027)* | $5.5M seed raised (Val Town) |
 
 
 
